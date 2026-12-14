@@ -5,7 +5,7 @@ The backend handles APIs, authentication, and database operations, while the fro
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 The project is divided into two main parts:
 
@@ -16,7 +16,7 @@ Both work together to create a complete e-commerce platform setup.
 
 ---
 
-## 🚀 Features
+## Features
 - User authentication
 - Product listing and details
 - Cart and checkout functionality
@@ -25,7 +25,7 @@ Both work together to create a complete e-commerce platform setup.
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 ### Backend
 - Spring Boot  
 - Java  
